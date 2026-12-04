@@ -1,0 +1,17 @@
+matplotlib
+moviepy
+networkx
+numpy
+openai
+opencv-python
+openpyxl
+pandas
+Pillow
+scikit-learn
+scipy
+seaborn
+statsmodels
+torch
+tqdm
+tslearn
+xlrd
